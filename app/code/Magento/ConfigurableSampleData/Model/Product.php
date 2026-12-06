@@ -82,6 +82,9 @@ class Product
                 'entity' => 'catalog_product',
                 'behavior' => 'append',
                 'import_images_file_dir' => 'pub/media/catalog/product',
+                // Fixture values (e.g. "Yes"/"No" for boolean attributes) are English labels.
+                // Pin the import locale so validation does not use the store's default locale.
+                'locale' => 'en_US',                
                 Import::FIELD_NAME_VALIDATION_STRATEGY =>
                     ProcessingErrorAggregatorInterface::VALIDATION_STRATEGY_SKIP_ERRORS
             ]
